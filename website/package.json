@@ -18,7 +18,7 @@
     "docblock-parser": "^1.0.0",
     "docusaurus-plugin-internaldocs-fb": "^0.5.6",
     "file-cli": "^1.2.0",
-    "glob": "^7.1.3",
+    "glob": "^14.0.6",
     "internaldocs-fb-helpers": "^1.2.0",
     "mermaid": "^8.8.4",
     "react": "^16.13.1",
